@@ -25,7 +25,7 @@ public class UsuarioAdmController {
     @Autowired
     private UsuarioAdmService usuarioService;
 
-    @PostMapping
+    @PostMapping("/cadastro")
     public void cadastrarUsuario(@RequestBody UsuarioCadastrarDTO dto){
         try {
             usuarioService.cadastrarUsuario(dto);
